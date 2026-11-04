@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+scikit-learn
+
+pillow
+opencv-python
+
+matplotlib
+seaborn
+
+torch
+torchvision
+torchaudio
+
+transformers 
