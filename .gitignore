@@ -12,9 +12,14 @@ venv/
 
 # Data and model files
 data/
+results/
 *.pt
 *.pth
 *.safetensors
+*.onnx
+*.engine
 
 # Environment variables
 .env
+
+.DS_Store
