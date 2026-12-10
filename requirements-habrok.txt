@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+scikit-learn
+
+pillow
+opencv-python
+ultralytics
+
+matplotlib
+seaborn
+
+
+transformers 
